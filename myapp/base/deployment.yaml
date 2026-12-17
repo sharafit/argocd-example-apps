@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: myapp
-        image: image: nginx:1.99-broken
+        image: nginx:1.99-broken
         ports:
         - containerPort: 80
